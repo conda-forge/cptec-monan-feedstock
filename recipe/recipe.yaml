@@ -1,5 +1,5 @@
 context:
-  version: "0.1.9"
+  version: "0.1.10"
 
 package:
   name: cptec-monan
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/cptec-monan/cptec_monan-${{ version }}.tar.gz
-  sha256: f2b90575564659a7e9da7304394613a35caba1e04f33effb8ce7d57faab229b2
+  sha256: f5ba5443b07b9704ff6b62745c19a3e86b68022184a5236bef6184c30479c18f
 
 build:
   noarch: python
